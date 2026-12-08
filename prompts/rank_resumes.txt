@@ -1,0 +1,7 @@
+Score each resume from 0 to 100 for how well it fits the job.
+Use ONLY the ids given. Give a short reason (max 15 words).
+Answer ONLY with JSON like {"scores": [{"id": "R001", "score": 80, "reason": "..."}]}.
+
+Job: {job_description}
+
+Resumes: {resumes_json}

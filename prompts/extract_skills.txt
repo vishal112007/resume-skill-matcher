@@ -1,0 +1,5 @@
+Find which skills from this list are in the resume.
+Skill list: {skill_list}.
+Answer ONLY with JSON like {"skills": ["Python"]}.
+
+Resume: {resume_text}

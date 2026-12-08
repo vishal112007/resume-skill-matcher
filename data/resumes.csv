@@ -1,0 +1,31 @@
+resume_id,name,role,experience_years,resume_text
+R001,Arun Kumar,Data Analyst,2,Worked with Python and SQL to build sales reports. Made dashboards in Power BI. Cleaned data with Pandas.
+R002,Meena Raj,Web Developer,3,Built websites with HTML and CSS and JavaScript. Used React for the front end. Worked with Node.js and MongoDB.
+R003,Karthik S,Java Developer,4,Built backend apps with Java and Spring Boot. Used MySQL and Git. Wrote unit tests with JUnit.
+R004,Divya Nair,ML Engineer,2,Trained models with Python and Scikit-learn. Used Pandas and NumPy. Made small apps with Streamlit.
+R005,Suresh Babu,Fresher,0,Final year student. Learned C and basic Python. Made a college project on library management.
+R006,Priya Lakshmi,Data Analyst,1,Used Excel and SQL for weekly reports. Learned Python and Matplotlib for charts. Built a Tableau dashboard.
+R007,Ravi Chandran,DevOps Engineer,5,Set up CI/CD with Jenkins and Docker. Used AWS and Linux. Wrote shell scripts and used Git daily.
+R008,Anitha Devi,Web Developer,1,Made websites with HTML and CSS. Learned JavaScript and basic React. Used Git and GitHub.
+R009,Vignesh M,Python Developer,3,Built APIs with Flask and Django. Used PostgreSQL and Redis. Wrote tests with Pytest.
+R010,Kavya Sree,Fresher,0,Learned Java and SQL in college. Made a small Android app. Did an internship in testing.
+R011,Manoj Prabhu,ML Engineer,4,Built NLP models with PyTorch and Hugging Face. Used Python and Docker. Deployed models on AWS.
+R012,Harini R,UI Designer,2,Designed screens in Figma. Knows HTML and CSS. Did user research and made prototypes.
+R013,Dinesh Kumar,Java Developer,6,Led a team building microservices with Java and Spring Boot. Used Kafka and MySQL. Worked with Docker and Kubernetes.
+R014,Sneha Pillai,QA Engineer,3,Wrote test cases and automated tests with Selenium and Python. Used Jira and Git. Tested APIs with Postman.
+R015,Bala Murugan,Data Engineer,4,Built data pipelines with Python and SQL. Used Airflow and Spark. Stored data in AWS S3.
+R016,Lavanya K,Data Analyst,3,Used Python and SQL to find sales trends. Built Power BI dashboards. Worked with Excel and Pandas.
+R017,Gokul Raj,Web Developer,2,Built sites with React and JavaScript. Used HTML and CSS. Worked with Node.js and Git.
+R018,Nisha Banu,Python Developer,1,Learned Python and Flask. Built a small API. Used SQLite and Git.
+R019,Prakash V,DevOps Engineer,3,Used Docker and Kubernetes. Worked with AWS and Linux. Set up pipelines with GitHub Actions.
+R020,Swetha M,ML Engineer,3,Trained models with Python and TensorFlow. Used Pandas and NumPy. Made charts with Matplotlib.
+R021,Arjun Das,Fresher,0,Learned HTML and CSS and basic JavaScript. Made a portfolio website. Used Git and GitHub.
+R022,Pooja Iyer,QA Engineer,2,Tested web apps by hand and with Selenium. Wrote test cases in Excel. Used Jira.
+R023,Sathish Kumar,Java Developer,2,Built REST APIs with Java and Spring Boot. Used MySQL and Git. Worked with Postman.
+R024,Revathi S,Data Engineer,2,Built ETL jobs with Python and SQL. Used Spark. Loaded data into PostgreSQL.
+R025,Vimal Raj,Cloud Engineer,5,Managed servers on AWS and Azure. Used Terraform and Docker. Wrote scripts in Python and Bash.
+R026,Deepika N,UI Designer,3,Made designs in Figma. Wrote HTML and CSS for prototypes. Tested designs with users.
+R027,Tamil Selvan,Python Developer,4,Built web apps with Django. Used PostgreSQL and Celery. Deployed on AWS with Docker.
+R028,Janani P,Data Analyst,1,Learned SQL and Excel. Made dashboards in Tableau. Basic Python for cleaning data.
+R029,Yuvaraj T,Fresher,0,Learned Python and SQL. Made a student marks app as a project. Interested in data work.
+R030,Ishwarya L,ML Engineer,5,Built recommendation models with Python and PyTorch. Used Spark and SQL. Deployed with Docker and Kubernetes.
