@@ -63,7 +63,8 @@ def extract_skills(text, skill_list):
     if not key:
         return None, "No API key found."
     prompt = (
-        "Use the exact spelling from the skill list"
+        "Find which skills from this list are in the resume. "
+        "Use the exact spelling from the skill list. "
         f"Skill list: {skill_list}. "
         'Answer ONLY with JSON like {"skills": ["Python"]}.\n\n'
         f"Resume: {text}"
@@ -81,6 +82,8 @@ def extract_skills(text, skill_list):
         return None, f"AI problem: {e}"
     found = [s for s in data.get("skills", []) if s in skill_list]
     return found, None
+
+
 def rank_resumes(job_text, data):
     key = os.getenv("GROQ_API_KEY")
     if not key:
@@ -121,6 +124,7 @@ def rank_resumes(job_text, data):
     if not rows:
         return None, "The AI gave no valid scores. Try again."
     return pd.DataFrame(rows), None
+
 
 with st.sidebar:
     st.header("Upload")
@@ -211,6 +215,7 @@ with tab3:
             st.warning("No skill from your list was found in this resume.")
         else:
             st.success("Skills found: " + ", ".join(found))
+
     st.divider()
     st.subheader("Match to a job")
     job_text = st.text_area("Paste the job description", height=150)

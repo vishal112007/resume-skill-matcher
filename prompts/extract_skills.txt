@@ -1,4 +1,5 @@
 Find which skills from this list are in the resume.
+Use the exact spelling from the skill list.
 Skill list: {skill_list}.
 Answer ONLY with JSON like {"skills": ["Python"]}.
 
