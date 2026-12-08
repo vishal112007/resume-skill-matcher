@@ -15,3 +15,14 @@ Model: openai/gpt-oss-20b
 | 9 | Rank with an empty job box | Warning: paste a job description |pass |
 | 10 | Browse search "Docker" | Only resumes with Docker | pass|
 
+**Change made:** Added one sentence to the skill-finder prompt: "Use the exact spelling from the skill list."
+
+**Re-test:** Tests 4, 5, and 6 were run again after the change.
+
+| # | Before | After |
+|---|--------|-------|
+| 4 | Pass | Pass |
+| 5 | Pass | Pass |
+| 6 | Pass | Pass |
+
+**Result:** The change did not make a visible difference on these tests. All three passed before and after. The sentence may still help with spelling problems (for example "pandas" and "Pandas"), but my 3 tests are too small to prove it. The code also keeps only skills that are in the skill list, so wrong spellings are removed anyway.
