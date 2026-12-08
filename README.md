@@ -34,4 +34,4 @@ I added one sentence to the skill prompt: "Use the exact spelling from the skill
 - AI scores are a help, not a final hiring decision. A human must decide.
 
 ## Live app
-(link added after deploy)
+https://resume-skill-matcher-doanwty5btfdfpxhtdtjlf.streamlit.app/
