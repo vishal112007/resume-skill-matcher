@@ -32,9 +32,10 @@ I added one sentence to the skill prompt: "Use the exact spelling from the skill
 - AI output is checked: unknown skills and unknown resume ids are removed.
 - Scores are limited to 0-100. Errors and bad AI output show clear messages.
 - AI scores are a help, not a final hiring decision. A human must decide.
+  
+##IMAGE 
+<img width="1897" height="1020" alt="Screenshot 2026-12-07 215442" src="https://github.com/user-attachments/assets/8dbf49fd-b171-436f-8435-b4612b849dc6" />
 
 ## Live app
 https://resume-skill-matcher-doanwty5btfdfpxhtdtjlf.streamlit.app/
-##IMAGE 
-<img width="1897" height="1020" alt="Screenshot 2026-12-07 215442" src="https://github.com/user-attachments/assets/8dbf49fd-b171-436f-8435-b4612b849dc6" />
 
